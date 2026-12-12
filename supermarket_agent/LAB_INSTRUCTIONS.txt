@@ -1,0 +1,5 @@
+1. Run every command from inside supermarket_agent/
+2. Start Ollama, pull nomic-embed-text and qwen3.5:4b
+3. python stock_server.py  (screenshot the FastMCP box), Ctrl+C
+4. python agent.py         (screenshot all 5 answers with the "Tools used" lines)
+Common errors: "connection refused" = Ollama not running; "No such file store_policy.txt" = wrong folder.
